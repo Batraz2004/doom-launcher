@@ -1,0 +1,44 @@
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Settings.resources
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Settings.resources
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Chopoko1\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Settings.resources
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Chopoko1\Desktop\тесте\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Settings.resources
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\Users\Chopoko1\Desktop\c#\задачки\windows forms\Приложения\ZDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
